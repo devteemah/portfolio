@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@config "./tailwind.config.js";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Inter", Georgia, serif;
+}
+
+@layer base {
+  body {
+    background-color: #F8FAFC; /* Updated to your new Citrus Mint & Indigo alabaster */
+    color: #111827;            /* Updated to your new espresso ink */
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+}
+
+
+/* Clean custom toggle for FAQ <details> */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+
+/* Custom input focus glow per UI Design System */
+.form-input:focus {
+  outline: none;
+  border-color: #C46D4E;
+  box-shadow: 0 0 0 3px rgba(196, 109, 78, 0.15);
+}
+
+
+/* 2-Column Hero Grid with 768px mobile breakpoint */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+
+
+
+
+/* 2. Gradient Highlight for Your Name or Hero Headline */
+.gradient-headline {
+  background: linear-gradient(135deg, #4F46E5 0%, #10B981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 3. Interactive Project Card Hover */
+.project-card {
+  background-color: #EEF2FF;
+  border: 1px solid #D8E0FA;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), 
+              box-shadow 0.25s ease, 
+              border-color 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #4F46E5;
+  box-shadow: 0 14px 28px -8px rgba(79, 70, 229, 0.18),
+              0 4px 10px -2px rgba(17, 24, 39, 0.06);
+}
+

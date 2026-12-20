@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTeemah — Custom Websites for Travel & Visa Consultants</title>
+  <meta name="description" content="Turn curious inquiries into high-trust, paying clients with a tailored Book-Me Page built for travel and visa consultants." />
+
+  <!-- Fixed Google Fonts: Fraunces (Headings) & Plus Jakarta Sans (Body & UI) -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <link rel="stylesheet" href="output.css">
+
+  <!-- Exact Reference Background Glow & Typography Enforcement -->
+  <style>
+    body {
+      background-color: #F8F7F3;
+      color: #222629;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .font-editorial {
+      font-family: 'Fraunces', serif;
+    }
+
+    /* Flowing Ambient Editorial Glow (Matches DevTeemah Brand Colors) */
+    .editorial-canvas {
+      position: relative;
+      background-color: #F8F7F3;
+      background-image: 
+        radial-gradient(circle at 92% 18%, rgba(38, 182, 212, 0.28) 0%, rgba(26, 150, 178, 0.14) 28%, transparent 58%),
+        radial-gradient(circle at 88% 58%, rgba(38, 182, 212, 0.18) 0%, rgba(239, 237, 230, 0.35) 32%, transparent 60%),
+        radial-gradient(circle at 12% 38%, rgba(239, 237, 230, 0.92) 0%, transparent 55%);
+    }
+
+  </style>
+</head>
+
+<body class="editorial-canvas antialiased selection:bg-[#C46D4E]/20 selection:text-[#1F1B18]">
+
+  <!-- =========================================================
+       SECTION 1: TRANSPARENT / GLASS NAVBAR
+  ========================================================= -->
+  <header class="sticky top-0 z-50 bg-alabaster/75 backdrop-blur-md">
+    <div class="max-w-container mx-auto px-6 md:px-12 h-24 flex items-center justify-between">
+      <!-- Brand Logo + Emblem -->
+      <a href="#" class="group inline-flex items-center gap-3">
+        <!-- Circular Emblem Container -->
+        <span class="w-10 h-10 rounded-full bg-alabaster border border-champagne/60 flex items-center justify-center p-1.5 shadow-sm transition-transform duration-200 group-hover:scale-105">
+          <img
+            src="images/dt-company-logo.svg"
+            alt="DevTeemah Logo"
+            class="w-full h-full object-contain"
+          />
+        </span>
+
+        <!-- Brand Name -->
+        <span class="font-editorial font-bold text-[22px] sm:text-[24px] text-espresso tracking-tight">
+          DevTeemah<span class="text-champagne">.</span>
+        </span>
+      </a>
+
+      <!-- Pill Action Button -->
+      <a href="#contact"
+         class="inline-flex items-center justify-center gap-2 bg-alabaster/90 hover:bg-espresso text-espresso hover:text-alabaster border border-taupe font-medium text-sm px-6 py-2.5 rounded-full transition-all duration-200 shadow-[0_4px_14px_rgba(34,38,41,0.04)]">
+        Let’s talk <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- =========================================================
+         SECTION 2: HERO SECTION
+    ========================================================= -->
+    <section class="relative pt-10 pb-20 md:pt-16 md:pb-28">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- LEFT COLUMN (60% / 7 cols): Value-Driven Copy & Pill Buttons -->
+          <div class="lg:col-span-7 text-left">
+            <!-- Eyebrow Text -->
+            <p class="text-[12px] font-semibold uppercase tracking-[0.14em] text-champagne/70 mb-5">
+              Custom Websites for Travel &amp; Visa Consultants
+            </p>
+
+            <!-- Main Headline -->
+            <h1 class=" text-4xl sm:text-5xl md:text-[56px] font-semibold text-espresso leading-[1.1] tracking-[-0.02em] mb-6">
+              Take <span class="text-terracotta">Your Agency</span> To The Next Level.
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg text-slateWarm leading-relaxed max-w-xl mb-10">
+              Hi, I'm Fatima. I build tailored 
+              <span class="text-espresso font-medium italic font-editorial">book-me pages</span>—clean, one-page websites designed around your destinations, visa process, and credibility so clients trust you on sight.
+            </p>
+
+            <!-- CTA Group -->
+            <div class="flex flex-col sm:flex-row items-center justify-start gap-4">
+              <a href="#contact"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-terracotta hover:bg-terracottaDark text-alabaster font-medium text-[15px] px-8 py-4 rounded-full transition-all duration-200 hover:-translate-y-0.5 shadow-md shadow-terracotta/30">
+                Claim Your Free Consultation <span aria-hidden="true">→</span>
+              </a>
+
+              <a href="#work"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-espresso hover:border-terracotta/50 font-medium text-[15px] px-7 py-3.5 rounded-full border border-taupe bg-alabaster/80 backdrop-blur-sm transition-colors duration-200">
+                See My Work <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN (40% / 5 cols): Circular Visual + Floating Glass Card -->
+          <div class="lg:col-span-5 relative mx-auto w-full max-w-[420px]">
+            <!-- Circular Frame -->
+            <div class="relative aspect-square rounded-full overflow-hidden border-4 border-alabaster/75 shadow-xl shadow-espresso/10 bg-sand">
+              <img
+                src="C:/Users/User/Desktop/Misc/me.png"
+                alt="Passport, boarding pass, and laptop representing custom websites for travel and visa consultants"
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Floating Glassmorphism Availability Card -->
+            <div class="mt-4 sm:mt-0 sm:absolute sm:bottom-4 sm:-right-4 w-full sm:w-[270px] rounded-2xl p-4 bg-alabaster/80 backdrop-blur-lg border border-alabaster/90 shadow-lg shadow-espresso/10">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="inline-block w-2 h-2 rounded-full bg-terracotta"></span>
+                <span class="text-[11px] font-semibold tracking-wide text-terracotta">Available for work</span>
+              </div>
+              <p class="text-xs text-slateWarm leading-relaxed">
+                Currently accepting new projects for <strong class="font-semibold text-espresso">January 2026.</strong>
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- =========================================================
+         SECTION 3: THE PROBLEM & SOLUTION (WHY YOU NEED THIS)
+    ========================================================= -->
+    <section class="py-20 md:py-28 border-b border-taupe/60">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+        <div class="max-w-[780px] mx-auto">
+
+          <!-- Eyebrow Label -->
+          <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-4">
+            The Trust Gap
+          </p>
+
+          <!-- Section Headline -->
+          <h2 class="text-3xl sm:text-4xl md:text-[42px] font-semibold text-espresso mb-6">
+            Why Great Consultants Lose Leads in the DMs
+          </h2>
+
+          <!-- Body Copy -->
+          <p class="text-base sm:text-lg text-slateWarm leading-relaxed mb-8">
+            You know how to get visas approved and plan seamless trips. But when prospects find you on Instagram or WhatsApp and ask 
+            <span class="italic text-espresso">“How much for UK/Canada?”</span>, sending them a wall of text or a messy social media page creates doubt. In an industry where clients fear scams, looking average costs you bookings.
+          </p>
+
+          <!-- The Shift (Soft Sand Highlight Box per UI Design System) -->
+          <div class="bg-sand border border-taupe rounded-2xl p-6 sm:p-8 md:p-10 shadow-editorial relative overflow-hidden">
+            <!-- Subtle Terracotta Left Accent Bar -->
+            <div class="absolute top-0 left-0 bottom-0 w-1.5 bg-terracotta"></div>
+
+            <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-terracotta mb-2">
+              The Shift
+            </p>
+            <p class="text-base sm:text-lg text-espresso leading-relaxed">
+              <strong class="font-semibold">Enter the “Book-Me Page.”</strong> Instead of repeating yourself in DMs, you send one clean, authoritative link that showcases your services, explains how you work, and invites serious clients to book you immediately.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         SECTION 4: FEATURED WORK (SELECTED PROJECTS)
+    ========================================================= -->
+    <section id="work" class="py-20 md:py-28 border-b border-taupe/60">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+
+        <!-- Section Header -->
+        <div class="max-w-[680px] mx-auto text-center mb-14 md:mb-16">
+          <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-4">
+            Selected Work
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[42px] font-semibold text-espresso mb-4">
+            Built for Clarity, Trust &amp; Conversion
+          </h2>
+          <p class="text-base sm:text-lg text-slateWarm leading-relaxed">
+            A look at recent custom websites designed to help businesses stand out, establish instant credibility, and capture leads effortlessly.
+          </p>
+        </div>
+
+        <!-- 2-Column Project Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+
+          <!-- PROJECT 1: Lanjar Gadgets -->
+          <article class="project-card bg-sand border border-taupe rounded-2xl overflow-hidden shadow-editorial flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+            <div>
+              <!-- 16:10 Browser-Frame Preview -->
+              <div class="bg-alabaster border-b border-taupe p-4 pb-0">
+                <div class="rounded-t-xl border border-b-0 border-taupe bg-white overflow-hidden shadow-sm">
+                  <!-- Browser Top Bar -->
+                  <div class="h-7 bg-sand/70 border-b border-taupe px-3 flex items-center justify-between">
+                    <div class="flex items-center gap-1.5">
+                      <span class="w-2.5 h-2.5 rounded-full bg-terracotta/60"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-champagne/60"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-taupe"></span>
+                    </div>
+                    <span class="text-[10px] text-slateWarm font-medium truncate max-w-[180px]">
+                      lanjar-gadgets.vercel.app
+                    </span>
+                    <span class="w-6"></span>
+                  </div>
+                  <!-- 16:10 Preview Canvas (Replace inner div with <img> screenshot anytime) -->
+                  <img src="images/lanjar-gadgets-screenshot.png" alt="">
+                </div>
+              </div>
+
+              <!-- Card Text Content -->
+              <div class="p-6 sm:p-8 pb-4">
+                <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-2">
+                  Retail &amp; Service Portal
+                </p>
+                <h3 class="text-2xl font-semibold text-espresso mb-3">
+                  Lanjar Gadgets
+                </h3>
+                <p class="text-slateWarm text-base leading-relaxed">
+                  A conversion-focused gadget storefront and repair portal featuring real-time inventory highlights, trust verification pillars, and instant ordering via WhatsApp.
+                </p>
+              </div>
+            </div>
+
+            <!-- Card Footer Link -->
+            <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2">
+              <a href="https://lanjar-gadgets.vercel.app"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 font-semibold text-terracotta hover:text-terracottaDark transition-colors">
+                View Live Site
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Zinta's Zest -->
+          <article class="project-card bg-sand border border-taupe rounded-2xl overflow-hidden shadow-editorial flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+            <div>
+              <!-- 16:10 Browser-Frame Preview -->
+              <div class="bg-alabaster border-b border-taupe p-4 pb-0">
+                <div class="rounded-t-xl border border-b-0 border-taupe bg-white overflow-hidden shadow-sm">
+                  <!-- Browser Top Bar -->
+                  <div class="h-7 bg-sand/70 border-b border-taupe px-3 flex items-center justify-between">
+                    <div class="flex items-center gap-1.5">
+                      <span class="w-2.5 h-2.5 rounded-full bg-terracotta/60"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-champagne/60"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-taupe"></span>
+                    </div>
+                    <span class="text-[10px] text-slateWarm font-medium truncate max-w-[180px]">
+                      zintaszest.vercel.app
+                    </span>
+                    <span class="w-6"></span>
+                  </div>
+                  <!-- 16:10 Preview Canvas (Replace inner div with <img> screenshot anytime) -->
+                  <img src="images/zintas-zest-screenshot.png" alt="">
+                </div>
+              </div>
+
+              <!-- Card Text Content -->
+              <div class="p-6 sm:p-8 pb-4">
+                <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-2">
+                  Brand &amp; Product Landing Page
+                </p>
+                <h3 class="text-2xl font-semibold text-espresso mb-3">
+                  Zinta’s Zest
+                </h3>
+                <p class="text-slateWarm text-base leading-relaxed">
+                  A clean, brand-forward product landing page built to showcase organic beverages, highlight customer testimonials, and drive direct orders effortlessly.
+                </p>
+              </div>
+            </div>
+
+            <!-- Card Footer Link -->
+            <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2">
+              <a href="https://zintaszest.vercel.app"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 font-semibold text-terracotta hover:text-terracottaDark transition-colors">
+                View Live Site
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Callout Banner Below Projects (Per Wireframe Blueprint) -->
+        <div class="bg-sand/70 border border-taupe rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+          <p class="text-base sm:text-lg text-espresso max-w-[660px]">
+            Want to see what a custom <strong class="font-semibold">“Book-Me Page”</strong> would look like for your travel or visa agency? Let’s map it out during your free consultation.
+          </p>
+          <a href="#contact"
+             class="w-full md:w-auto shrink-0 inline-flex items-center justify-center bg-terracotta hover:bg-terracottaDark text-alabaster font-semibold text-sm sm:text-base px-6 py-3.5 rounded-[10px] transition-all duration-200 hover:-translate-y-0.5 shadow-editorial">
+            Map Out My Page →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: THE SIGNATURE OFFER ("BOOK-ME PAGE" PACKAGE)
+    ========================================================= -->
+    <section id="offer" class="py-20 md:py-28 border-b border-taupe/60">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+
+        <!-- Section Header -->
+        <div class="max-w-[680px] mx-auto text-center mb-12 md:mb-14">
+          <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-4">
+            The Signature Offer
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[42px] font-semibold text-espresso">
+            Everything You Need to Look Like the #1 Choice
+          </h2>
+        </div>
+
+        <!-- Centerpiece Deep Espresso Package Card -->
+        <div class="max-w-[780px] mx-auto bg-espresso text-alabaster rounded-2xl border border-champagne/30 p-8 sm:p-10 md:p-12 shadow-editorial relative overflow-hidden">
+
+          <!-- Subtle Top Champagne Gold Accent Line -->
+          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-champagne/40 via-champagne to-champagne/40"></div>
+
+          <!-- Top Row: Package Name & Price -->
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-8 mb-8 border-b border-alabaster/15">
+            <div>
+              <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.12em] text-champagne bg-champagne/15 px-3 py-1 rounded-full mb-3">
+                All-In-One Launch Package
+              </span>
+              <h3 class="text-2xl sm:text-3xl font-semibold text-alabaster">
+                The Custom “Book-Me Page”
+              </h3>
+            </div>
+
+            <div class="sm:text-right shrink-0">
+              <div class="font-editorial text-4xl sm:text-[44px] font-semibold text-alabaster leading-none">
+                ₦150,000
+              </div>
+              <p class="text-sm text-alabaster/70 mt-1.5">
+                One-time payment
+              </p>
+            </div>
+          </div>
+
+          <!-- What's Included List -->
+          <div class="mb-10">
+            <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-5">
+              What’s Included
+            </p>
+
+            <ul class="space-y-4 text-base text-alabaster/90">
+              <li class="flex items-start gap-3.5">
+                <span class="text-champagne font-bold text-lg leading-6 shrink-0" aria-hidden="true">✓</span>
+                <span><strong class="font-semibold text-alabaster">Free Strategy Consultation</strong> to map out your services and destinations</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="text-champagne font-bold text-lg leading-6 shrink-0" aria-hidden="true">✓</span>
+                <span><strong class="font-semibold text-alabaster">Tailored One-Page Website</strong> built specifically around your brand and workflow</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="text-champagne font-bold text-lg leading-6 shrink-0" aria-hidden="true">✓</span>
+                <span><strong class="font-semibold text-alabaster">Mobile-First &amp; Fast-Loading</strong> so it opens smoothly from Instagram and WhatsApp links</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="text-champagne font-bold text-lg leading-6 shrink-0" aria-hidden="true">✓</span>
+                <span><strong class="font-semibold text-alabaster">Direct Inquiry &amp; Booking Setup</strong> so prospects can reach you effortlessly</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="text-champagne font-bold text-lg leading-6 shrink-0" aria-hidden="true">✓</span>
+                <span><strong class="font-semibold text-alabaster">Ready-to-Share Live Link</strong> upon launch</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="text-champagne font-bold text-lg leading-6 shrink-0" aria-hidden="true">✓</span>
+                <span><strong class="font-semibold text-alabaster">FREE 30 Days Website Maintenance</strong> <span class="text-alabaster/65">(Optional ₦10k/month care plan after)</span></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- CTA Button (Full-width on mobile < 640px) -->
+          <div class="pt-2">
+            <a href="#contact"
+               class="w-full inline-flex items-center justify-center bg-terracotta hover:bg-terracottaDark text-alabaster font-semibold text-base sm:text-lg px-8 py-4 rounded-[10px] transition-all duration-200 hover:-translate-y-0.5 shadow-editorial">
+              Start With Your Free Consultation
+            </a>
+            <p class="text-center text-xs text-alabaster/60 mt-3.5">
+              No payment required today — we start with a free 15-minute strategy chat.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         SECTION 6: HOW IT WORKS (3 SIMPLE STEPS)
+    ========================================================= -->
+    <section id="process" class="py-20 md:py-28 border-b border-taupe/60">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+
+        <!-- Section Header -->
+        <div class="max-w-[680px] mx-auto text-center mb-14 md:mb-16">
+          <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-4">
+            Simple Process
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[42px] font-semibold text-espresso">
+            From Idea to Live Booking Link in 3 Steps
+          </h2>
+        </div>
+
+        <!-- 3-Column Process Grid (Single-column stack with 24px gap on mobile) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+
+          <!-- Step 1 -->
+          <div class="bg-sand border border-taupe rounded-2xl p-8 shadow-editorial">
+            <span class="inline-block font-editorial text-3xl font-semibold text-champagne mb-4">
+              01
+            </span>
+            <h3 class="text-xl sm:text-2xl font-semibold text-espresso mb-3">
+              Free Consultation
+            </h3>
+            <p class="text-slateWarm text-base leading-relaxed">
+              We have a quick chat about your travel or visa services, target destinations, and what makes clients choose you.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="bg-sand border border-taupe rounded-2xl p-8 shadow-editorial">
+            <span class="inline-block font-editorial text-3xl font-semibold text-champagne mb-4">
+              02
+            </span>
+            <h3 class="text-xl sm:text-2xl font-semibold text-espresso mb-3">
+              Custom Design &amp; Build
+            </h3>
+            <p class="text-slateWarm text-base leading-relaxed">
+              I design and develop your tailored website with clear messaging and a premium, trustworthy feel.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="bg-sand border border-taupe rounded-2xl p-8 shadow-editorial">
+            <span class="inline-block font-editorial text-3xl font-semibold text-champagne mb-4">
+              03
+            </span>
+            <h3 class="text-xl sm:text-2xl font-semibold text-espresso mb-3">
+              Launch &amp; Start Booking
+            </h3>
+            <p class="text-slateWarm text-base leading-relaxed">
+              Once approved, your site goes live. Put the link in your bio, share it everywhere, and start converting inquiries into bookings.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: FREQUENTLY ASKED QUESTIONS (FAQ)
+    ========================================================= -->
+    <section id="faq" class="py-20 md:py-28 border-b border-taupe/60">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+
+        <!-- Section Header -->
+        <div class="max-w-[680px] mx-auto text-center mb-12 md:mb-14">
+          <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-4">
+            Common Questions
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[42px] font-semibold text-espresso">
+            Frequently Asked Questions
+          </h2>
+        </div>
+
+        <!-- Accordion Container -->
+        <div class="max-w-[780px] mx-auto space-y-4">
+
+          <!-- FAQ 1 -->
+          <details class="group bg-sand border border-taupe rounded-2xl shadow-editorial overflow-hidden" open>
+            <summary class="flex items-center justify-between gap-4 p-6 sm:p-7 cursor-pointer select-none">
+              <h3 class="font-sans text-base sm:text-lg font-semibold text-espresso leading-snug">
+                How long does it take to build my Book-Me Page?
+              </h3>
+              <span class="faq-icon text-terracotta text-2xl font-light leading-none transition-transform duration-200 shrink-0" aria-hidden="true">
+                +
+              </span>
+            </summary>
+            <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-0 text-slateWarm text-base leading-relaxed border-t border-taupe/50 mt-1 pt-4">
+              Once we have your service details and content ready, your custom page is typically built and ready to launch within 5 to 7 business days.
+            </div>
+          </details>
+
+          <!-- FAQ 2 -->
+          <details class="group bg-sand border border-taupe rounded-2xl shadow-editorial overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 p-6 sm:p-7 cursor-pointer select-none">
+              <h3 class="font-sans text-base sm:text-lg font-semibold text-espresso leading-snug">
+                Does the ₦150k cover my domain name and hosting?
+              </h3>
+              <span class="faq-icon text-terracotta text-2xl font-light leading-none transition-transform duration-200 shrink-0" aria-hidden="true">
+                +
+              </span>
+            </summary>
+            <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-0 text-slateWarm text-base leading-relaxed border-t border-taupe/50 mt-1 pt-4">
+              No—you pay for your domain name (e.g., <em class="text-espresso">youragency.com</em>) and hosting directly so that you own 100% of your digital property. I will guide you step-by-step on setting it up easily.
+            </div>
+          </details>
+
+          <!-- FAQ 3 -->
+          <details class="group bg-sand border border-taupe rounded-2xl shadow-editorial overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 p-6 sm:p-7 cursor-pointer select-none">
+              <h3 class="font-sans text-base sm:text-lg font-semibold text-espresso leading-snug">
+                What happens after the free 30 days of maintenance?
+              </h3>
+              <span class="faq-icon text-terracotta text-2xl font-light leading-none transition-transform duration-200 shrink-0" aria-hidden="true">
+                +
+              </span>
+            </summary>
+            <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-0 text-slateWarm text-base leading-relaxed border-t border-taupe/50 mt-1 pt-4">
+              Your website stays live and continues working for you. If you ever want me to handle regular updates, tweaks, or monitoring, you can opt into my ₦10k/month maintenance plan—completely optional.
+            </div>
+          </details>
+
+          <!-- FAQ 4 -->
+          <details class="group bg-sand border border-taupe rounded-2xl shadow-editorial overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 p-6 sm:p-7 cursor-pointer select-none">
+              <h3 class="font-sans text-base sm:text-lg font-semibold text-espresso leading-snug">
+                What if I don’t have professional photos or written text yet?
+              </h3>
+              <span class="faq-icon text-terracotta text-2xl font-light leading-none transition-transform duration-200 shrink-0" aria-hidden="true">
+                +
+              </span>
+            </summary>
+            <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-0 text-slateWarm text-base leading-relaxed border-t border-taupe/50 mt-1 pt-4">
+              No problem. During our free consultation, I will help you structure your messaging and guide you on the exact details we need to make your business shine.
+            </div>
+          </details>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         SECTION 8: CONTACT SECTION (LEAD CAPTURE FORM)
+    ========================================================= -->
+    <section id="contact" class="py-20 md:py-28">
+      <div class="max-w-container mx-auto px-6 md:px-12">
+
+        <!-- Section Header -->
+        <div class="max-w-[640px] mx-auto text-center mb-12">
+          <p class="text-[12px] font-semibold uppercase tracking-[0.12em] text-champagne mb-4">
+            Get Started
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[42px] font-semibold text-espresso mb-4">
+            Ready to Turn More Inquiries Into Bookings?
+          </h2>
+          <p class="text-base sm:text-lg text-slateWarm leading-relaxed">
+            Fill out the short form below to claim your free consultation. I’ll review your details and reach out within 24 hours.
+          </p>
+        </div>
+
+        <!-- Clean White Form Card -->
+        <div class="max-w-[640px] mx-auto bg-white border border-taupe rounded-2xl p-6 sm:p-10 shadow-editorial">
+          <form id="leadForm" class="space-y-6">
+
+            <!-- Full Name -->
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-espresso mb-2">
+                Full Name <span class="text-terracotta">*</span>
+              </label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                placeholder="e.g., Amina Yusuf"
+                class="form-input w-full bg-alabaster/50 border border-taupe rounded-[10px] px-4 py-3.5 text-base text-espresso placeholder:text-slateWarm/50 transition-all"
+              />
+            </div>
+
+            <!-- Business / Agency Name -->
+            <div>
+              <label for="agencyName" class="block text-sm font-medium text-espresso mb-2">
+                Business / Agency Name <span class="text-terracotta">*</span>
+              </label>
+              <input
+                type="text"
+                id="agencyName"
+                name="agencyName"
+                required
+                placeholder="e.g., Horizon Visa & Travels"
+                class="form-input w-full bg-alabaster/50 border border-taupe rounded-[10px] px-4 py-3.5 text-base text-espresso placeholder:text-slateWarm/50 transition-all"
+              />
+            </div>
+
+            <!-- Email & WhatsApp (2 Columns on Tablet/Desktop) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="email" class="block text-sm font-medium text-espresso mb-2">
+                  Email Address <span class="text-terracotta">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="you@agency.com"
+                  class="form-input w-full bg-alabaster/50 border border-taupe rounded-[10px] px-4 py-3.5 text-base text-espresso placeholder:text-slateWarm/50 transition-all"
+                />
+              </div>
+
+              <div>
+                <label for="whatsapp" class="block text-sm font-medium text-espresso mb-2">
+                  WhatsApp Phone Number <span class="text-terracotta">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="whatsapp"
+                  name="whatsapp"
+                  required
+                  placeholder="e.g., +234 800 000 0000"
+                  class="form-input w-full bg-alabaster/50 border border-taupe rounded-[10px] px-4 py-3.5 text-base text-espresso placeholder:text-slateWarm/50 transition-all"
+                />
+              </div>
+            </div>
+
+            <!-- Services / Destinations -->
+            <div>
+              <label for="services" class="block text-sm font-medium text-espresso mb-2">
+                What services/destinations do you specialize in? <span class="text-terracotta">*</span>
+              </label>
+              <textarea
+                id="services"
+                name="services"
+                rows="4"
+                required
+                placeholder="e.g., UK & Canada study visas, Schengen tourist visas, Dubai holiday packages..."
+                class="form-input w-full bg-alabaster/50 border border-taupe rounded-[10px] px-4 py-3.5 text-base text-espresso placeholder:text-slateWarm/50 transition-all resize-y"
+              ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              id="submitBtn"
+              class="w-full inline-flex items-center justify-center bg-terracotta hover:bg-terracottaDark text-alabaster font-semibold text-base px-8 py-4 rounded-[10px] transition-all duration-200 hover:-translate-y-0.5 shadow-editorial disabled:opacity-60 disabled:cursor-not-allowed"
+            >
+              Book My Free Consultation
+            </button>
+
+            <!-- Status Message Box (Hidden by default) -->
+            <div id="formStatus" class="hidden rounded-[10px] p-4 text-sm text-center font-medium"></div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="border-t border-taupe bg-sand/50 py-10">
+    <div class="max-w-container mx-auto px-6 md:px-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <a href="#" class="font-editorial font-bold text-lg text-espresso">
+        DevTeemah<span class="text-terracotta">.</span>
+      </a>
+      <p class="text-sm text-slateWarm">
+        © 2026 DevTeemah. Custom Web Development for Travel &amp; Visa Consultants.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FORM SUBMISSION SCRIPT (GOOGLE SHEETS + EMAIL ALERTS)
+  ========================================================= -->
+
+</body>
+
+  <script>
+    // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL BELOW:
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby0ipGA33pxAcs_RP_i03ok9z-2qCKHfJtOZinotpZwh3XVWLu-fgJkPGv4qjBN-COm/exec';
+
+    const form = document.getElementById('leadForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formStatus = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending Your Request...';
+      formStatus.classList.add('hidden');
+
+      const formData = new URLSearchParams(new FormData(form));
+
+      try {
+        const response = await fetch(SCRIPT_URL, {
+          method: 'POST',
+          body: formData
+        });
+
+        if (!response.ok) {
+          throw new Error(`Server responded with ${response.status}`);
+        }
+
+        formStatus.textContent = 'Thank you! Your consultation request has been received. DevTeemah will reach out within 24 hours.';
+        formStatus.className = 'rounded-[10px] p-4 text-sm text-center font-medium bg-sand border border-champagne/50 text-espresso block';
+        form.reset();
+      } catch (error) {
+        console.error('Submission error:', error);
+        formStatus.textContent = 'Something went wrong while sending your message. Please try again.';
+        formStatus.className = 'rounded-[10px] p-4 text-sm text-center font-medium bg-terracotta/15 border border-terracotta text-espresso block';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Book My Free Consultation';
+      }
+    });
+
+  </script>
+
+</html>
