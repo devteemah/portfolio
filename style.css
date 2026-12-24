@@ -8,9 +8,9 @@
 
 @layer base {
   body {
-    background-color: #F8FAFC; /* Updated to your new Citrus Mint & Indigo alabaster */
-    color: #111827;            /* Updated to your new espresso ink */
-    font-family: var(--font-sans);
+    background-color: #F8F7F3;
+    color: #222629;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 16px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
@@ -37,8 +37,19 @@ html {
   backdrop-filter: blur(10px);
 }
 
+.font-editorial {
+  font-family: 'Fraunces', serif;
+}
 
-
+/* Flowing Ambient Editorial Glow (Matches DevTeemah Brand Colors) */
+.editorial-canvas {
+  position: relative;
+  background-color: #F8F7F3;
+  background-image: 
+    radial-gradient(circle at 92% 18%, rgba(38, 182, 212, 0.28) 0%, rgba(26, 150, 178, 0.14) 28%, transparent 58%),
+    radial-gradient(circle at 88% 58%, rgba(38, 182, 212, 0.18) 0%, rgba(239, 237, 230, 0.35) 32%, transparent 60%),
+    radial-gradient(circle at 12% 38%, rgba(239, 237, 230, 0.92) 0%, transparent 55%);
+}
 
 
 /* Clean custom toggle for FAQ <details> */

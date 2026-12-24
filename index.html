@@ -22,29 +22,32 @@
   
   <link rel="stylesheet" href="output.css">
 
-  <!-- Exact Reference Background Glow & Typography Enforcement -->
-  <style>
-    body {
-      background-color: #F8F7F3;
-      color: #222629;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
 
-    .font-editorial {
-      font-family: 'Fraunces', serif;
-    }
+  <script>
+    (function() {
+      var gtmLoaded = false;
+      function loadGTM() {
+        if (gtmLoaded) return;
+        gtmLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K3PGGL2Z';
+        document.head.appendChild(s);
+      }
+      window.addEventListener('load', function() {
+        setTimeout(loadGTM, 2500);
+      });
+      ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(function(evt) {
+        window.addEventListener(evt, loadGTM, { once: true, passive: true });
+      });
+    })();
+  </script>
 
-    /* Flowing Ambient Editorial Glow (Matches DevTeemah Brand Colors) */
-    .editorial-canvas {
-      position: relative;
-      background-color: #F8F7F3;
-      background-image: 
-        radial-gradient(circle at 92% 18%, rgba(38, 182, 212, 0.28) 0%, rgba(26, 150, 178, 0.14) 28%, transparent 58%),
-        radial-gradient(circle at 88% 58%, rgba(38, 182, 212, 0.18) 0%, rgba(239, 237, 230, 0.35) 32%, transparent 60%),
-        radial-gradient(circle at 12% 38%, rgba(239, 237, 230, 0.92) 0%, transparent 55%);
-    }
-
-  </style>
 </head>
 
 <body class="editorial-canvas antialiased selection:bg-[#C46D4E]/20 selection:text-[#1F1B18]">
@@ -834,54 +837,10 @@
   ========================================================= -->
 
 </body>
-
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3PGGL2Z"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
 
-  <script>
-    // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL BELOW:
-    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby0ipGA33pxAcs_RP_i03ok9z-2qCKHfJtOZinotpZwh3XVWLu-fgJkPGv4qjBN-COm/exec';
 
-    const form = document.getElementById('leadForm');
-    const submitBtn = document.getElementById('submitBtn');
-    const formStatus = document.getElementById('formStatus');
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Sending Your Request...';
-      formStatus.classList.add('hidden');
-
-      const formData = new URLSearchParams(new FormData(form));
-
-      try {
-        const response = await fetch(SCRIPT_URL, {
-          method: 'POST',
-          body: formData
-        });
-
-        if (!response.ok) {
-          throw new Error(`Server responded with ${response.status}`);
-        }
-
-        formStatus.textContent = 'Thank you! Your consultation request has been received. DevTeemah will reach out within 24 hours.';
-        formStatus.className = 'rounded-[10px] p-4 text-sm text-center font-medium bg-sand border border-champagne/50 text-espresso block';
-        form.reset();
-      } catch (error) {
-        console.error('Submission error:', error);
-        formStatus.textContent = 'Something went wrong while sending your message. Please try again.';
-        formStatus.className = 'rounded-[10px] p-4 text-sm text-center font-medium bg-terracotta/15 border border-terracotta text-espresso block';
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Book My Free Consultation';
-      }
-    });
-
+  <script src="form.js" defer>
   </script>
 
 </html>
