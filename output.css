@@ -7,10 +7,7 @@
     --font-serif: "Inter", Georgia, serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-cyan-300: oklch(86.5% 0.127 207.078);
     --color-cyan-400: oklch(78.9% 0.154 211.53);
-    --color-cyan-500: oklch(71.5% 0.143 215.221);
-    --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
     --container-xl: 36rem;
@@ -778,9 +775,6 @@
   .text-\[1\.125rem\] {
     font-size: 1.125rem;
   }
-  .text-\[1px\] {
-    font-size: 1px;
-  }
   .text-\[10px\] {
     font-size: 10px;
   }
@@ -870,9 +864,6 @@
   }
   .text-champagne {
     color: #26B6D4;
-  }
-  .text-champagne\/70 {
-    color: color-mix(in oklab, #26B6D4 70%, transparent);
   }
   .text-espresso {
     color: #222629;
